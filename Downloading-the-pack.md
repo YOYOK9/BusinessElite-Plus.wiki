@@ -10,4 +10,4 @@ Step 6: In the search bar (the one beside Fetured drop down) Type: **BusinessEli
 Step 7: Click the "install" button on the **BusinessElite-Plus** Modpack  
 Step 8: Once it is down installing click Play
 ***
-If the game crashes with GC overloaded or 
+If the game crashes with GC overloaded or OutofMemory errors then you will need to allocate more memory to the pack. See 
