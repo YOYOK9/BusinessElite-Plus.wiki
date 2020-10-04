@@ -1,14 +1,26 @@
 ***All the commands that Rookies have on the Server:***  
 Claiming:
-- FTB claim system
+- N/A (WIP)
    
 Commands: 
-- /home set   (1 home only)  
-- /home  
-- /spawn  
-- /fly  
-- /list   
-- /msg  
-- /tpa (and its subs) 
+> Teleports
+-  back
+- rtp
+- rtpnear
+- rtpfar
+- spawn
+- tpa
+- tpadeny
+- tpaaccept
+
+>Homes
+- Max 1
+- home
+- sethome <name>
+- delhome
+
+> Chat
+- msg
+- respond (/r)
 
 More coming soon
