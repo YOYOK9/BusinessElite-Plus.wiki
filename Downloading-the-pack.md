@@ -23,4 +23,4 @@ Step 4: In the search bar (the one that says "Search for Modpacks") Type: **Busi
 Step 5: Click the "install" button on the **BusinessElite-Plus** Modpack  \
 Step 6: Once it is down installing click Play \
 ***
-If the game crashes with GC overloaded or OutofMemory errors then you will need to allocate more memory to the pack. See 
+If the game crashes with GC overloaded or OutofMemory errors then you will need to allocate more memory to the pack. See https://github.com/YOYOK9/BusinessElite-Plus/wiki/Memory-Issues
