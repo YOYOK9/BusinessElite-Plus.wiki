@@ -1,0 +1,1 @@
+The Public BE+ server is currently in an Open Beta. To join it contact staff in discord (@staff). Do note there will be some questions that must be answered before you can join. 
