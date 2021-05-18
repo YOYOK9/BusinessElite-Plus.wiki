@@ -1,6 +1,6 @@
 If you have installed the pack an it is crashing due to "GC" or OutofMemory" Errors then you will need to allocate more Memory
 ***
-BE+ Needs an average of 4000 MB+ depending on computer and hardware  
+BE+ Needs an average of 5000 MB+ depending on computer and hardware  
   
 **Allocating more MEM**  
 Step 1: Open the twitch launcher  
